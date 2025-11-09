@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico de Plantas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Diagnóstico de Plantas</h1>
+        
+        <div class="ip" id="ip">Cargando IP...</div>
+        
+        <div class="qr">
+            <div id="qrcode"></div>
+            <p>Escanea con tu móvil</p>
+        </div>
+
+        <!-- Cámara móvil -->
+        <div class="cam" id="mobileCam">
+            <video id="video" playsinline></video>
+            <button id="snap">Tomar Foto</button>
+        </div>
+
+        <!-- Síntomas -->
+        <div class="symptoms">
+            <textarea id="symptoms" placeholder="Ej: Hojas amarillas, se caen, manchas negras..."></textarea>
+        </div>
+
+        <button id="diagnose">Diagnosticar</button>
+
+        <!-- Resultado -->
+        <div class="result" id="result">
+            <h2>Tu planta tiene:</h2>
+            <div id="diagnosis"></div>
+            <img id="photoPreview" src="" alt="Foto de tu planta">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
